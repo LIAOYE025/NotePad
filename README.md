@@ -370,7 +370,7 @@ app/
 │   │   ├── NotesList.java          # 笔记列表活动
 │   │   ├── NoteEditor.java         # 笔记编辑器
 │   │   ├── CategoriesList.java     # 分类列表活动
-│   │   ├── CategoryEditor.java      # 分类编辑器
+│   │   ├── CategoryEditor.java     # 分类编辑器
 │   │   ├── TodoList.java           # 待办事项列表活动
 │   │   ├── TodoEditor.java         # 待办事项编辑器
 │   │   ├── NotePadProvider.java    # 数据提供者
@@ -404,14 +404,14 @@ app/
    - 启动应用后进入笔记列表界面
    - 列表显示所有笔记的标题、修改时间和分类
 
-   <img src="screenshots/笔记页面.png" alt="笔记页面" width="30%">
+   <img src="screenshots/notes_page.png" alt="笔记页面" width="30%">
 
 2. **创建新笔记**
    - 点击菜单中的"New note"或使用快捷键
    - 输入笔记内容
    - 点击保存按钮或使用返回键自动保存
 
-   <img src="screenshots/笔记编写页面.png" alt="笔记编写页面" width="30%">
+   <img src="screenshots/notes_editor.png" alt="笔记编写页面" width="30%">
 
 3. **编辑笔记**
    - 点击列表中的笔记项
@@ -422,15 +422,15 @@ app/
    - 在编辑笔记时选择分类
    - 或通过菜单进入分类管理界面
 
-   <img src="screenshots/笔记分类.png" alt="笔记分类" width="30%">
+   <img src="screenshots/notes_categories.png" alt="笔记分类" width="30%">
 
-   <img src="screenshots/对笔记进行归类.png" alt="对笔记进行归类" width="30%">
+   <img src="screenshots/notes_categorize.png" alt="对笔记进行归类" width="30%">
 
 5. **搜索笔记**
    - 使用搜索框输入关键词
    - 系统会实时过滤显示匹配的笔记
 
-   <img src="screenshots/笔记搜索.png" alt="笔记搜索" width="30%">
+   <img src="screenshots/notes_search.png" alt="笔记搜索" width="30%">
 
 ### 分类功能
 
@@ -442,14 +442,14 @@ app/
    - 输入分类名称
    - 保存分类
 
-   <img src="screenshots/添加分类.png" alt="添加分类" width="30%">
+   <img src="screenshots/add_category.png" alt="添加分类" width="30%">
 
 3. **编辑分类**
    - 点击列表中的分类项
    - 修改分类名称
    - 保存更改
 
-   <img src="screenshots/修改或添加分类.png" alt="修改或添加分类" width="30%">
+   <img src="screenshots/edit_add_category.png" alt="修改或添加分类" width="30%">
 
 4. **删除分类**
    - 长按分类项打开上下文菜单
@@ -460,7 +460,7 @@ app/
 1. **查看待办列表**
    - 通过菜单选择"Todos"进入待办事项列表
 
-   <img src="screenshots/代办页面.png" alt="代办页面" width="30%">
+   <img src="screenshots/todos_page.png" alt="代办页面" width="30%">
 
 2. **创建待办事项**
    - 点击"New Todo"
@@ -468,23 +468,23 @@ app/
    - 设置截止日期和优先级
    - 保存待办事项
 
-   <img src="screenshots/添加代办页面.png" alt="添加代办页面" width="30%">
+   <img src="screenshots/add_todo_page.png" alt="添加代办页面" width="30%">
 
-   <img src="screenshots/编写代办.png" alt="编写代办" width="30%">
+   <img src="screenshots/todos_editor.png" alt="编写代办" width="30%">
 
 3. **管理待办事项**
    - 点击列表项编辑待办事项
    - 使用复选框标记完成状态
    - 长按打开上下文菜单进行复制或删除
 
-   <img src="screenshots/代办更新后页面.png" alt="代办更新后页面" width="30%">
+   <img src="screenshots/todos_updated.png" alt="代办更新后页面" width="30%">
 
-   <img src="screenshots/可对代办进行勾选 表示已经完成.png" alt="可对代办进行勾选 表示已经完成" width="30%">
+   <img src="screenshots/todos_check.png" alt="可对代办进行勾选 表示已经完成" width="30%">
 
 4. **筛选待办事项**
    - 使用菜单选项按状态筛选
    
-   <img src="screenshots/代办搜索.png" alt="代办搜索" width="30%">
+   <img src="screenshots/todos_search.png" alt="代办搜索" width="30%">
 
 ## 开发说明
 
