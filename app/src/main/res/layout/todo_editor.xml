@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    android:padding="@dimen/padding_medium">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_background"
+        android:elevation="@dimen/card_elevation"
+        android:padding="@dimen/padding_large">
+
+        <EditText
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:background="@drawable/edit_text_background"
+            android:padding="@dimen/padding_medium"
+            android:hint="@string/todo_title_hint"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint"
+            android:textSize="@dimen/text_size_large"
+            android:capitalize="sentences" />
+
+        <view
+            android:id="@+id/content"
+            class="com.example.android.notepad.TodoEditor$LinedEditText"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:background="@drawable/edit_text_background"
+            android:gravity="top"
+            android:hint="@string/todo_content_hint"
+            android:padding="@dimen/padding_medium"
+            android:scrollbars="vertical"
+            android:fadingEdge="vertical"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint"
+            android:textSize="@dimen/text_size_medium"
+            android:capitalize="sentences"
+            android:layerType="software" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/spacing_medium">
+
+            <Button
+                android:id="@+id/due_date_button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/spacing_small"
+                android:background="@color/colorPrimary"
+                android:textColor="@color/background_white"
+                android:text="@string/todo_select_due_date"
+                android:textSize="@dimen/text_size_small" />
+
+            <Spinner
+                android:id="@+id/priority"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/spacing_small"
+                android:background="@drawable/edit_text_background"
+                android:entries="@array/priority_array" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/completed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:textColor="@color/text_primary"
+            android:text="@string/todo_completed"
+            android:textSize="@dimen/text_size_medium" />
+
+    </LinearLayout>
+</ScrollView>

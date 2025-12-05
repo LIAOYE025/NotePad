@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Copyright (C) 2007 The Android Open Source Project
-
-     Licensed under the Apache License, Version 2.0 (the "License");
-     you may not use this file except in compliance with the License.
-     You may obtain a copy of the License at
-  
-          http://www.apache.org/licenses/LICENSE-2.0
-  
-     Unless required by applicable law or agreed to in writing, software
-     distributed under the License is distributed on an "AS IS" BASIS,
-     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-     See the License for the specific language governing permissions and
-     limitations under the License.
--->
-
 <resources>
     <string name="app_name">NotePad</string>
     <string name="live_folder_name">Notes</string>
@@ -26,13 +11,16 @@
     <string name="menu_add">New note</string>
     <string name="menu_save">Save</string>
     <string name="menu_delete">Delete</string>
+    <string name="menu_edit">Edit</string>
     <string name="menu_open">Open</string>
     <string name="menu_revert">Revert changes</string>
     <string name="menu_copy">Copy</string>
     <string name="menu_paste">Paste</string>
+    <string name="menu_select_category">Select Category</string>
 
     <string name="button_ok">OK</string>
     <string name="text_title">Title:</string>
+    <string name="text_select_category">Select a category for this note:</string>
 
     <string name="resolve_edit">Edit note</string>
     <string name="resolve_title">Edit title</string>
@@ -40,4 +28,68 @@
     <string name="error_title">Error</string>
     <string name="error_message">Error loading note</string>
     <string name="nothing_to_save">There is nothing to save</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search notes...</string>
+    
+    <string name="title_categories">Categories</string>
+    <string name="title_category">Edit Category</string>
+    <string name="menu_categories">Categories</string>
+    <string name="menu_all_notes">All Notes</string>
+    <string name="menu_uncategorized">Uncategorized</string>
+    <string name="menu_new_category">New category</string>
+    <string name="menu_add_category">Add Category</string>
+    <string name="menu_delete_category">Delete category</string>
+    <string name="menu_edit_category">Edit category</string>
+    <string name="error_category_name">Category name is required</string>
+    <string name="error_category_name_required">Category name is required</string>
+    <string name="error_category_exists">Category already exists</string>
+    <string name="error_saving_category">Error saving category</string>
+    <string name="error_delete_note">Error deleting note</string>
+    <string name="category_name_label">Category name:</string>
+    <string name="category_default">Default</string>
+    <string name="category_work">Work</string>
+    <string name="category_personal">Personal</string>
+    <string name="category_study">Study</string>
+    <string name="menu_discard">Discard</string>
+    <string name="menu_back">Back</string>
+    
+    <string name="menu_todos">Todos</string>
+    <string name="title_todos_list">Todos</string>
+    <string name="title_todo">Todo</string>
+    <string name="title_create_todo">New Todo</string>
+    <string name="title_edit_todo">Edit: %1$s</string>
+    <string name="menu_save_todo">Save Todo</string>
+    <string name="menu_delete_todo">Delete Todo</string>
+    <string name="menu_discard_todo">Discard Todo</string>
+    <string name="menu_add_todo">New Todo</string>
+    <string name="menu_revert_todo">Revert changes</string>
+    <string name="menu_copy_todo">Copy</string>
+    <string name="menu_paste_todo">Paste</string>
+    <string name="menu_complete_todo">Mark Complete</string>
+    <string name="menu_incomplete_todo">Mark Incomplete</string>
+    <string name="menu_all_todos">All Todos</string>
+    <string name="menu_active_todos">Active</string>
+    <string name="menu_completed_todos">Completed</string>
+    <string name="menu_overdue_todos">Overdue</string>
+    <string name="todo_title_hint">Todo title</string>
+    <string name="todo_content_hint">Todo description</string>
+    <string name="todo_due_date">Due Date</string>
+    <string name="todo_select_due_date">Select Due Date</string>
+    <string name="todo_priority">Priority</string>
+    <string name="todo_priority_high">High</string>
+    <string name="todo_priority_medium">Medium</string>
+    <string name="todo_priority_low">Low</string>
+    <string name="todo_completed">Completed</string>
+    <string name="todo_category">Category</string>
+    <string name="todo_no_due_date">No due date</string>
+    <string name="menu_toggle_complete">Toggle Complete</string>
+    <string name="no_todos">No todos found</string>
+    <string name="error_todo_title">Please enter a title</string>
+    <string name="error_saving_todo">Error saving todo</string>
+    <string name="error_delete_todo">Error deleting todo</string>
+    <string name="nothing_to_save_todo">There is nothing to save</string>
+    <string name="search_todos_hint">Search todos...</string>
+    <string name="resolve_edit_todo">Edit todo</string>
+    <string name="resolve_title_todo">Edit todo title</string>
+    <string name="menu_back_to_notes">Back to Notes</string>
 </resources>

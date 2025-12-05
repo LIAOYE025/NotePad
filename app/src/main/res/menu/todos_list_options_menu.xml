@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--  This is our one standard application action (creating a new todo). -->
+    <item android:id="@+id/menu_add"
+          android:icon="@drawable/ic_menu_compose"
+          android:title="@string/menu_add"
+          android:alphabeticShortcut='a'
+          android:showAsAction="always" />
+    <!--  Search action -->
+    <item android:id="@+id/menu_search"
+          android:title="@string/search"
+          android:icon="@android:drawable/ic_menu_search"
+          android:showAsAction="ifRoom|collapseActionView"
+          android:actionViewClass="android.widget.SearchView" />
+    <!--  If there is currently data in the clipboard, this adds a PASTE menu item to the menu
+          so that the user can paste in the data.. -->
+    <item android:id="@+id/menu_paste"
+          android:icon="@drawable/ic_menu_compose"
+          android:title="@string/menu_paste"
+          android:alphabeticShortcut='p' />
+    <!--  Edit action -->
+    <item android:id="@+id/menu_edit"
+          android:icon="@android:drawable/ic_menu_edit"
+          android:title="@string/menu_edit"
+          android:alphabeticShortcut='e' />
+    <!--  Back to notes action -->
+    <item android:id="@+id/menu_back_to_notes"
+          android:icon="@android:drawable/ic_menu_revert"
+          android:title="@string/menu_back_to_notes"
+          android:alphabeticShortcut='b'
+          android:showAsAction="ifRoom" />
+</menu>

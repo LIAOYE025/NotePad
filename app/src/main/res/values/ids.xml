@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Menu item IDs for categories -->
+    <item type="id" name="menu_all_notes" />
+    <item type="id" name="menu_uncategorized" />
+    <item type="id" name="menu_category_start" />
+    <item type="id" name="menu_category_end" />
+</resources>
